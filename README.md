@@ -1,5 +1,4 @@
-[quiz-addictions-version-html-autonome-à-héberger.html](https://github.com/user-attachments/files/36044807/quiz-addictions-version-html-autonome-a-heberger.html)
-# quizz-lyc-e<!DOCTYPE html>
+
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
